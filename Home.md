@@ -1,5 +1,5 @@
 ## `Installation`
-`preconditional steps`
+`pre steps`
 ```
 variables(poetry path, discordToken)
 
@@ -11,9 +11,8 @@ run as poetry and plugin parameters
 
 once program is stopped
 remove project
-
 ```
-`Note: once you've added this file to `
+`post steps`
 
 ## `Resources`
 [`Python OpenAI Documentation`](https://github.com/openai/openai-python)
