@@ -1,1 +1,7 @@
-Welcome to the Project-RCoD wiki!
+## `Installation`
+```
+few
+```
+
+## `Resources`
+[`Python OpenAI Documentation`](https://github.com/openai/openai-python)
