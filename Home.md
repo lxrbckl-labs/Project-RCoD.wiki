@@ -15,4 +15,4 @@ remove project
 `post steps`
 
 ## `Resources`
-[`Python OpenAI Documentation`](https://github.com/openai/openai-python)
+[`Python OpenAI Documentation`](https://github.com/openai/openai-python) [`DiscordPy Documentation`](https://discordpy.readthedocs.io/en/stable/)
