@@ -1,1 +1,1 @@
-### [**`lxRbckl.com`**](https://lxrbckl.com/)
+### [`lxRbckl.com`](https://lxrbckl.com/)
