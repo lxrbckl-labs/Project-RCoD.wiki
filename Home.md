@@ -1,18 +1,38 @@
 ## `Installation`
-`pre steps`
+```bash
+#!/bin/bash
+
+
+repository=https://github.com/lxRbckl/Project-RCoD.git
+poetry=/Library/Frameworks/Python.framework/Versions/3.8/bin/poetry
+
+role=""
+contact=""
+guildId=None
+motivation=""
+tokenOpenai=""
+tokenDiscord=""
+
+
+git clone $repository
+cd Project-RCoD
+
+
+poetry install
+poetry run python3 -c "
+from source.bot import Bot;\
+Bot(\
+   pRole = str('$role'),\
+   pContact = str('$contact'),\
+   pGuildId = int('$guildId'),\
+   pMotivation = str('$motivation'),\
+   pTokenOpenai = str('$tokenOpenai')\
+).run(str('$tokenDiscord'));"
+
+
+cd ..
+rm -rf Project-RCoD
 ```
-variables(poetry path, discordToken)
-
-clone most recent version of repo
-cd into repo
-
-install poetry
-run as poetry and plugin parameters
-
-once program is stopped
-remove project
-```
-`post steps`
 
 ## `Resources`
 [`Python OpenAI Documentation`](https://github.com/openai/openai-python) [`DiscordPy Documentation`](https://discordpy.readthedocs.io/en/stable/)
