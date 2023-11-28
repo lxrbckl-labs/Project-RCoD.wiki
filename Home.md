@@ -3,7 +3,7 @@
 
 
 ## `Installation`
-`here is what is below`
+`here is what to do`
 
 
 **`rcod.sh`**
