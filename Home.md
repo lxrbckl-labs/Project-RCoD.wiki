@@ -1,3 +1,7 @@
+## `Documentation`
+**`role`** *`str`* `this is an example`
+
+
 ## `Installation`
 ```bash
 #!/bin/bash
