@@ -3,9 +3,9 @@
 
 
 ## `Installation`
-```
-here is what describes below
-```
+`here is what is below`
+
+
 **`rcod.sh`**
 ```bash
 #!/bin/bash
