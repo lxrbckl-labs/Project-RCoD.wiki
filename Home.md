@@ -1,5 +1,8 @@
 ## `Documentation`
 **`role`** *`str`* `this is an example`
+**`guildId`** *`str`* `a copy of server id`
+**`channelId`** *`str`* `a copy of channel id`
+**`applicationId`** *`str`* `located under the bot's developer portal`
 
 
 ## `Installation`
