@@ -1,15 +1,12 @@
-## `Documentation`
+### `Documentation`
 **`role`** *`str`* `this is an example`
 **`guildId`** *`str`* `a copy of server id`
 **`channelId`** *`str`* `a copy of channel id`
 **`applicationId`** *`str`* `located under the bot's developer portal`
 
+---
 
-## `Installation`
-`here is what to do`
-
-
-**`rcod.sh`**
+### `Installation`
 ```bash
 #!/bin/bash
 
@@ -44,6 +41,4 @@ Bot(\
 cd ..
 rm -rf Project-RCoD
 ```
-
-## `Resources`
-[`Python OpenAI Documentation`](https://github.com/openai/openai-python) [`DiscordPy Documentation`](https://discordpy.readthedocs.io/en/stable/)
+*`details about what the file does`*
