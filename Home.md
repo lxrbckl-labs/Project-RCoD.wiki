@@ -17,7 +17,8 @@ poetry=/Library/Frameworks/Python.framework/Versions/3.8/bin/poetry
 role=""
 contact=""
 guildId=None
-motivation=""
+motivation="Give me a motivational quote to start my day!"
+
 tokenOpenai=""
 tokenDiscord=""
 
