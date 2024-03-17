@@ -16,7 +16,7 @@ poetry=/Library/Frameworks/Python.framework/Versions/3.8/bin/poetry
 
 role=""
 contact=""
-motivation="Give me a motivational quote to start my day!"
+query="Give me a motivational quote to start my day!"
 
 guildId=None
 
@@ -33,9 +33,9 @@ poetry run python3 -c "
 from source.bot import Bot;\
 Bot(\
    pRole = str('$role'),\
+   pQuery = str('$query'),\
    pContact = str('$contact'),\
    pGuildId = int('$guildId'),\
-   pMotivation = str('$motivation'),\
    pTokenOpenai = str('$tokenOpenai')\
 ).run(str('$tokenDiscord'));"
 
