@@ -1,13 +1,8 @@
-### `Documentation`
-**`role`** *`str`* `this is an example`
-**`guildId`** *`str`* `a copy of server id`
-**`channelId`** *`str`* `a copy of channel id`
-**`applicationId`** *`str`* `located under the bot's developer portal`
+## Boot Script
 
----
-
-### `Installation`
-```bash
+*`boot.sh`* **`REQUIRED`**
+> `variable` **`required?`** `variable purpose`
+```sh
 #!/bin/bash
 
 
@@ -43,4 +38,5 @@ Bot(\
 cd ..
 rm -rf Project-RCoD
 ```
-*`details about what the file does`*
+
+---
