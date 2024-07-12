@@ -1,7 +1,5 @@
-# Project Title
-<p align="justify">
-Insert Here
-</p>
+# Project RCoD: Return Calls on Discord
+> Reconnect to dropped Discord calls on Retina displays.
 
 ---
 ### Why it's discontinued?
