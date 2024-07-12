@@ -2,6 +2,7 @@
 > Reconnect to dropped Discord calls on Retina displays.
 
 ---
+
 ### Why it's discontinued?
 <p align="justify">
 Insert Here
