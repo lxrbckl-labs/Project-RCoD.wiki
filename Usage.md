@@ -1,6 +1,6 @@
 ## Boot Script
 
-*`boot.sh`* **`REQUIRED`**
+*`boot.sh`*
 > `variable` **`required?`** `variable purpose`
 ```sh
 #!/bin/bash
